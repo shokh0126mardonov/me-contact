@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Shohjahon Mardonov | Backend Developer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <meta name="description" content="Backend Developer Portfolio | Python, Django, FastAPI, Telegram Bot, PostgreSQL">
+    <meta name="author" content="Shohjahon Mardonov">
+
+    <style>
+        :root {
+            --bg: #0f172a;
+            --card: #020617;
+            --text: #e5e7eb;
+            --muted: #94a3b8;
+            --accent: #38bdf8;
+            --border: #1e293b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.7;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        a:hover {
+            opacity: 0.85;
+        }
+
+        .container {
+            max-width: 1150px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: var(--muted);
+            font-size: 18px;
+        }
+
+        .cta {
+            margin-top: 25px;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 10px 18px;
+            border-radius: 8px;
+            background: var(--accent);
+            color: #020617;
+            font-weight: 600;
+        }
+
+        .btn.secondary {
+            background: transparent;
+            color: var(--accent);
+            border: 1px solid var(--accent);
+        }
+
+        /* ===== SECTIONS ===== */
+        section {
+            margin-top: 60px;
+        }
+
+        section h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            border-left: 4px solid var(--accent);
+            padding-left: 12px;
+        }
+
+        .card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 20px;
+        }
+
+        /* ===== ABOUT ===== */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .info p {
+            margin-bottom: 10px;
+        }
+
+        /* ===== SKILLS ===== */
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill {
+            background: #1e293b;
+            padding: 8px 14px;
+            border-radius: 999px;
+            font-size: 14px;
+        }
+
+        /* ===== PROJECTS ===== */
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .project h3 {
+            margin-bottom: 8px;
+        }
+
+        .project p {
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        /* ===== CONTACT ===== */
+        .contact-links a {
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            margin: 80px 0 30px;
+            text-align: center;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* ===== MOBILE ===== */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 30px;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- HERO -->
+    <header>
+        <h1>Shohjahon Mardonov</h1>
+        <p>Backend Developer • Python • Django • FastAPI</p>
+
+        <div class="cta">
+            <a class="btn" href="https://t.me/shokhjahon_0126" target="_blank">Telegram</a>
+            <a class="btn secondary" href="mailto:smardonov203@gmail.com?subject=Backend%20Developer%20bilan%20bog‘lanish
+&body=Assalomu%20alaykum,%0A%0ASiz%20bilan%20loyiha%20bo‘yicha%20bog‘lanmoqchi%20edim.">Email</a>
+        </div>
+    </header>
+
+    <!-- ABOUT -->
+    <section>
+        <h2>Men haqimda</h2>
+        <div class="card about-grid">
+            <div>
+                <p>
+                    Men backend developer sifatida Python ekotizimida ishlayman.
+                    REST API, Telegram botlar va ma’lumotlar bazasi bilan ishlash tajribam bor.
+                </p>
+                <p>
+                    Asosiy e’tiborim — <b>toza arxitektura</b>, <b>xavfsizlik</b> va
+                    <b>kengaytiriladigan tizimlar</b>.
+                </p>
+            </div>
+
+            <div class="info">
+                <p><b>Status:</b> Backend Developer / Junior (amaliyotchi)</p>
+                <p><b>Email:</b> smardonov203@gmail.com</p>
+                <p><b>Instagram:</b> <a href="https://instagram.com/_shokhjahon__571" target="_blank">Instagram</a></p>
+                <p><b>Telegram kanal:</b> <a href="https://t.me/backend_sn" target="_blank">Backend</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section>
+        <h2>Texnologiyalar</h2>
+        <div class="card skills">
+            <span class="skill">Python</span>
+            <span class="skill">FastAPI</span>
+            <span class="skill">Django</span>
+            <span class="skill">Django REST Framework</span>
+            <span class="skill">Telegram Bot API</span>
+            <span class="skill">PostgreSQL</span>
+            <span class="skill">SQLAlchemy</span>
+            <span class="skill">Django ORM</span>
+            <span class="skill">Git / GitHub</span>
+            <span class="skill">Linux / Server</span>
+            <span class="skill">Nginx</span>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section>
+        <h2>Loyihalar</h2>
+        <div class="projects">
+
+            <article class="card project">
+                <h3>Telegram Bot Platform</h3>
+                <p>Foydalanuvchi bilan ishlovchi, webhook asosida yozilgan bot.</p>
+                <a href="https://github.com/shokh0126mardonov/dars_jadval_bot.git" target="_blank">GitHub →</a>
+            </article>
+
+            <article class="card project">
+                <h3>FastAPI REST API</h3>
+                <p>JWT auth, PostgreSQL, SQLAlchemy asosidagi backend.</p>
+                <a href="https://github.com/shokh0126mardonov/Fastapi-todo-jwt" target="_blank">GitHub →</a>
+            </article>
+
+            <article class="card project">
+                <h3>Django CRM System</h3>
+                <p>Django + DRF, role-based access, admin panel.</p>
+                <a href="https://github.com/shokh0126mardonov/drf-Face-id.git" target="_blank">GitHub →</a>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section>
+        <h2>Aloqa</h2>
+        <div class="card contact-links">
+<a href="mailto:smardonov203@gmail.com?subject=Backend%20Developer%20bilan%20boglanish&body=Assalomu%20alaykum,%0A%0ASiz%20bilan%20loyiha%20boyicha%20boglanmoqchi%20edim.">
+    📧 Email orqali yozish
+</a>
+            <a href="https://t.me/shokhjahon_0126" target="_blank">💬 Telegram orqali yozish</a>
+            <a href="https://t.me/sm_repo_bot?text=Assalomu%20alaykum,%20siz%20bilan%20bog‘lanmoqchi%20edim"
+               target="_blank">
+                🤖 Telegram botga xabar yuborish
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 Shohjahon Mardonov — Backend Developer
+    </footer>
+
+</div>
+
+</body>
+</html>
